@@ -70,6 +70,11 @@ img {
   display: block;
 }
 
+img[src="assets/vaktija.webp"] {
+  filter: drop-shadow(1px 0 0 white) drop-shadow(-1px 0 0 white)
+          drop-shadow(0 1px 0 white) drop-shadow(0 -1px 0 white);
+}
+
 /* Pixel-art scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
