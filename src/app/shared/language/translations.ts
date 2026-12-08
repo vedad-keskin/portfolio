@@ -19,7 +19,7 @@ export type TranslationKey =
     | 'nightfall_desc' | 'kino_zona_desc' | 'majstor_ba_desc'
     | 'festify_desc' | 'bookhana_desc' | 'gms_desc' | 'vaktija_desc' | 'bracket_challenge_desc' | 'quivro_desc' | 'viking_desc' | 'engineering_tools_desc'
     // Mobile & Desktop app descriptions
-    | 'nightfall_app_desc' | 'rummy_tracker_desc'
+    | 'nightfall_app_desc' | 'vaktija_app_desc' | 'rummy_tracker_desc'
     | 'stickr_app_desc'
     | 'vital_sphere_mobile_desc' | 'vital_sphere_desktop_desc'
     | 'iron_vault_app_desc' | 'iron_vault_admin_desc'
@@ -88,6 +88,7 @@ export const EN: Record<TranslationKey, string> = {
     engineering_tools_desc: 'A LV electrical design toolkit — cable sizing, power network planning, and lightning risk assessment.',
 
     nightfall_app_desc: 'A werewolf + impostor party game — two classic social deduction games in one app.',
+    vaktija_app_desc: 'Prayer timetable with prayer reminders, home-screen widgets, a Qibla compass, a calendar with Islamic holidays, duas, and dhikr.',
     rummy_tracker_desc: 'Track scores in Rummy card games — add players, keep round scores, and rank session winners.',
     stickr_app_desc: 'Track sticker album collections and complete sets with ease.',
     vital_sphere_mobile_desc: 'A wellness center management app for browsing products, booking services, and purchasing wellness boxes.',
@@ -177,6 +178,7 @@ export const BS: Record<TranslationKey, string> = {
     engineering_tools_desc: 'Alati za LV elektroprojektovanje — dimenzionisanje kablova, planiranje napajanja i procjena rizika od udara groma.',
 
     nightfall_app_desc: 'Vukodlak + impostor društvene igre — dvije klasične igre dedukcije u jednoj aplikaciji.',
+    vaktija_app_desc: 'Namaska vaktija uz podsjetnike za namaz, widgete na početnom ekranu, kompas za kiblu, kalendar sa praznicima, dove i zikrove.',
     rummy_tracker_desc: 'Pratite rezultate u kartaškoj igri Rummy — dodajte igrače, bilježite bodove po rundama i rangirajte pobjednike.',
     stickr_app_desc: 'Pratite kolekcije sličica i kompletirajte albume bez muke.',
     vital_sphere_mobile_desc: 'Aplikacija wellness centra za pregled proizvoda, rezervaciju usluga i kupovinu wellness kutija.',

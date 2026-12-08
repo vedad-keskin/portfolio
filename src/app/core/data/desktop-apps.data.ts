@@ -2,6 +2,16 @@ import { Project } from '../models/project.model';
 
 export const DESKTOP_APPS: Project[] = [
     {
+        id: 'shfc-remastered',
+        name: 'SHFC Remastered',
+        descriptionKey: 'shfc_remastered_desc',
+        logoPath: 'assets/shfc-remastered.webp',
+        url: 'https://github.com/vedad-keskin/app-releases/releases/download/shfc-remastered/SportsHeadsRemastered-Portable.zip',
+        downloadUrl: 'https://github.com/vedad-keskin/app-releases/releases/download/shfc-remastered/SportsHeadsRemastered-Portable.zip',
+        tags: ['Windows', 'Ruffle', 'Game', 'SWF', 'Remaster', "Mod"],
+        category: 'desktop',
+    },
+    {
         id: 'vital-sphere-admin',
         name: 'Vital Sphere Admin',
         descriptionKey: 'vital_sphere_desktop_desc',
@@ -98,16 +108,6 @@ export const DESKTOP_APPS: Project[] = [
         downloadUrl: 'https://github.com/vedad-keskin/app-releases/releases/download/ironvault-admin.v1.1.1/IronVault.Admin.V.1.1.1.rar',
         tags: ['Windows', 'Flutter', 'RabbitMQ', '.NET', 'PostgreSQL', 'Render'],
         backendUrl: 'https://iron-vault.onrender.com',
-        category: 'desktop',
-    },
-    {
-        id: 'shfc-remastered',
-        name: 'SHFC Remastered',
-        descriptionKey: 'shfc_remastered_desc',
-        logoPath: 'assets/shfc-remastered.webp',
-        url: 'https://github.com/vedad-keskin/app-releases/releases/download/shfc-remastered/SportsHeadsRemastered-Portable.zip',
-        downloadUrl: 'https://github.com/vedad-keskin/app-releases/releases/download/shfc-remastered/SportsHeadsRemastered-Portable.zip',
-        tags: ['Windows', 'Ruffle', 'Game', 'SWF', 'Remaster', "Mod"],
         category: 'desktop',
     },
 ];

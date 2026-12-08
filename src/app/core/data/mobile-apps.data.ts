@@ -2,16 +2,6 @@ import { Project } from '../models/project.model';
 
 export const MOBILE_APPS: Project[] = [
     {
-        id: 'nightfall-app',
-        name: 'Nightfall: Werewolves',
-        descriptionKey: 'nightfall_app_desc',
-        logoPath: 'assets/nightfall.webp',
-        url: 'https://play.google.com/store/apps/details?id=com.nightfall.app',
-        playStoreUrl: 'https://play.google.com/store/apps/details?id=com.nightfall.app',
-        tags: ['Android', 'Flutter', 'Game', 'Firebase', 'Google Play'],
-        category: 'mobile',
-    },
-    {
         id: 'quivro-mobile',
         name: 'Quivro',
         descriptionKey: 'quivro_app_desc',
@@ -19,6 +9,26 @@ export const MOBILE_APPS: Project[] = [
         url: 'https://play.google.com/store/apps/details?id=com.quivro.app',
         playStoreUrl: 'https://play.google.com/store/apps/details?id=com.quivro.app',
         tags: ['Android', 'Flutter', 'Firebase', 'Game', 'Multiplayer', 'Google Play'],
+        category: 'mobile',
+    },
+    {
+        id: 'vaktija-mobile',
+        name: 'Vaktija',
+        descriptionKey: 'vaktija_app_desc',
+        logoPath: 'assets/vaktija.webp',
+        url: 'https://play.google.com/store/apps/details?id=app.vaktija',
+        playStoreUrl: 'https://play.google.com/store/apps/details?id=app.vaktija',
+        tags: ['Android', 'Flutter', 'Offline', 'Notifications', 'Widgets', 'Google Play'],
+        category: 'mobile',
+    },
+    {
+        id: 'nightfall-app',
+        name: 'Nightfall: Werewolves',
+        descriptionKey: 'nightfall_app_desc',
+        logoPath: 'assets/nightfall.webp',
+        url: 'https://play.google.com/store/apps/details?id=com.nightfall.app',
+        playStoreUrl: 'https://play.google.com/store/apps/details?id=com.nightfall.app',
+        tags: ['Android', 'Flutter', 'Game', 'Firebase', 'Google Play'],
         category: 'mobile',
     },
     {

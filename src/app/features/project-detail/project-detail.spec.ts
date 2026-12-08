@@ -17,6 +17,7 @@ describe('Project detail alternate links', () => {
             ['quivro', 'https://quivro.org/', 'https://quivro.vercel.app/'],
             ['vaktija', 'https://vaktija.life/', 'https://vaktija-bh.vercel.app/'],
             ['viking', 'https://vo-viking.vercel.app/', ''],
+            ['vaktija-mobile', 'https://play.google.com/store/apps/details?id=app.vaktija', ''],
         ]) {
             route.snapshot.paramMap = convertToParamMap({ id });
             const fixture = TestBed.createComponent(ProjectDetailComponent);
