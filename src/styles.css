@@ -70,7 +70,10 @@ img {
   display: block;
 }
 
-img[src="assets/vaktija.webp"] {
+img[src="assets/vaktija.webp"],
+img[src="assets/engineering-tools.webp"],
+img[src="assets/iron-vault.webp"],
+img[src="assets/cine-vibe.webp"] {
   filter: drop-shadow(1px 0 0 white) drop-shadow(-1px 0 0 white)
           drop-shadow(0 1px 0 white) drop-shadow(0 -1px 0 white);
 }
